@@ -19,6 +19,7 @@ $ docker run <br>
 $ docker exec -ti nome_do_container bash <br>
 
 -- Entrar em um cantainer usando outro processo do docker<br>
+-- É como entar em outra instancia do docker mas com todos os arquivos da instância original.
 $ docker attach -ti nome_do_container bash <br>
 
 
