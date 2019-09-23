@@ -11,7 +11,7 @@ docker run -tid --name [nome_do_container] [caminho_da_imagem]:1.0
 docker build <br>
 docker push <br>
 
--- Adiconar a imagem ao servidor de produção
+-- Adiconar a imagem ao servidor de produção <br>
 docker pull <br>
 docker run <br>
 
@@ -23,12 +23,12 @@ docker exec -ti nome_do_container bash <br>
 docker attach -ti nome_do_container bash <br>
 
 -- Apagar containers que já morreram <br>
-docker rm -v $(docker ps -a -q -f status=exited)
+docker rm -v $(docker ps -a -q -f status=exited) <br>
 
 -- Apagar imagens soltas <br>
 docker rmi $(docker images -f dangling=true -q) <br>
 
 -- Limpando volumes esquecidos <br>
-docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup-volumes
+docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup- <br> volumes
 
 
