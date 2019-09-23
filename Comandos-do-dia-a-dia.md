@@ -1,2 +1,8 @@
 
 **Comandos do dia a dia**
+
+-- Construir a imagem do Docker após montalo <br>
+$ docker build -t [Nome_da_imagem]:1.0 .
+
+-- Subir um container a partir da imagem <br>
+$ docker run -tid --name [nome_do_container] [nome_da_imagem]:1.0 
