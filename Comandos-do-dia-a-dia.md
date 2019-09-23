@@ -5,4 +5,4 @@
 $ docker build -t [Nome_da_imagem]:1.0 .
 
 -- Subir um container a partir da imagem <br>
-$ docker run -tid --name [nome_do_container] [nome_da_imagem]:1.0 
+$ docker run -tid --name [nome_do_container] [caminho_da_imagem]:1.0 
