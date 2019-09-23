@@ -2,24 +2,33 @@
 **Comandos do dia a dia**
 
 -- Construir a imagem do Docker após montalo <br>
-$ docker build -t [Nome_da_imagem]:1.0 .
+docker build -t [Nome_da_imagem]:1.0 .
 
 -- Subir um container a partir da imagem <br>
-$ docker run -tid --name [nome_do_container] [caminho_da_imagem]:1.0 
+docker run -tid --name [nome_do_container] [caminho_da_imagem]:1.0 
 
 -- Disponibilizar a imaem para produção. <br>
-$ docker build <br>
-$ docker push <br>
+docker build <br>
+docker push <br>
 
 -- Adiconar a imagem ao servidor de produção
-$ docker pull <br>
-$ docker run <br>
+docker pull <br>
+docker run <br>
 
 -- Entrar em um cantainer <br>
-$ docker exec -ti nome_do_container bash <br>
+docker exec -ti nome_do_container bash <br>
 
 -- Entrar em um cantainer usando outro processo do docker<br>
 -- É como entar em outra instancia do docker mas com todos os arquivos da instância original. <br>
-$ docker attach -ti nome_do_container bash <br>
+docker attach -ti nome_do_container bash <br>
+
+-- Apagar containers que já morreram <br>
+docker rm -v $(docker ps -a -q -f status=exited)
+
+-- Apagar imagens soltas <br>
+docker rmi $(docker images -f dangling=true -q) <br>
+
+-- Limpando volumes esquecidos <br>
+docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup-volumes
 
 
