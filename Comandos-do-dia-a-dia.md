@@ -29,6 +29,6 @@ docker rm -v $(docker ps -a -q -f status=exited) <br>
 docker rmi $(docker images -f dangling=true -q) <br>
 
 -- Limpando volumes esquecidos <br>
-docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup- <br> volumes
+docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup- volumes <br> 
 
 
