@@ -14,3 +14,11 @@ $ docker push <br>
 -- Adiconar a imagem ao servidor de produção
 $ docker pull <br>
 $ docker run <br>
+
+-- Entrar em um cantainer <br>
+$ docker exec -ti nome_do_container bash <br>
+
+-- Entrar em um cantainer usando outro processo do docker<br>
+$ docker attach -ti nome_do_container bash <br>
+
+
