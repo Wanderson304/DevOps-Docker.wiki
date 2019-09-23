@@ -1,7 +1,7 @@
 
 **Treinamentos**
 
-1 - [Docker: nivelando conhecimento](https://www.youtube.com/watch?v=hCMcQfGb4cA&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=2) <br>
+1 - [Docker: nivelando conhecimento](https://www.youtube.com/watch?v=hCMcQfGb4cA&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=2) - OK<br>
 
 2 - [Docker Fundamentals](https://www.youtube.com/watch?v=w8oAUopLIlc&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=4) <br>
 
