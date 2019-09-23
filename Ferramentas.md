@@ -2,4 +2,4 @@
 
 **Ferramentas**
 
-docker-compose.yml <br>
+Docker-compose <br>
