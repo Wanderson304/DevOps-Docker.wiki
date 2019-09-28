@@ -1,6 +1,8 @@
 
 **Comandos do dia a dia**
 
+[Comandos mais usados](https://woliveiras.com.br/posts/comandos-mais-utilizados-no-docker/) <br>
+
 -- Construir a imagem do Docker após montalo <br>
 docker build -t [Nome_da_imagem]:1.0 .
 
