@@ -6,3 +6,7 @@
 2 - [Docker Fundamentals](https://www.youtube.com/watch?v=w8oAUopLIlc&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=4) - 13:14 <br>
 
 3 - [Docker Arquitetura](https://www.youtube.com/watch?v=TbTR0Hpi96c&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=3) <br>
+
+4 - [Docker do zero - introdução a administração de containers](https://www.udemy.com/course/docker-introducao-a-administracao-de-containers/) <br> 
+
+5 - [Docker para desenvolvedores Javascript / Node.JS](https://www.udemy.com/course/docker-nodejs/) <br>
