@@ -1,5 +1,6 @@
 **Sites e Blogs**
 
-[Labs Play Docker](https://labs.play-with-docker.com/) <br>
-[Docker](https://docker.com/) <br>
+[Docker](https://docker.com/) - Site Oficial <br>
+[Labs Play Docker](https://labs.play-with-docker.com/) - Simulador<br>
+[Hub Docker](https://hub.docker.com/) -Repositório de imagens <br>
 
