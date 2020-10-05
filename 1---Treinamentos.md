@@ -7,5 +7,7 @@
 
 3 - [Docker Arquitetura](https://www.youtube.com/watch?v=TbTR0Hpi96c&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=3) <br>
 
-4 - [Docker do zero - introdução a administração de containers](https://www.udemy.com/course/docker-introducao-a-administracao-de-containers/) <br> 
+4 - [Docker do zero - introdução a administração de containers](https://www.udemy.com/course/docker-introducao-a-administracao-de-containers/) <br>
 
+ 
+https://www.udemy.com/course/docker-para-desenvolvedores-e-administradores-de-redes/
