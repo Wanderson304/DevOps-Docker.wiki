@@ -41,3 +41,5 @@ docker container ls  <br>
 
 -- Exibir container que já foram executados <br>
 docker container ls -a <br>
+
+-- [Copiar arquivos para dentro do container](https://www.youtube.com/watch?v=nChxlWTDAak&list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_&index=3&t=3247s) - Em 57:14
