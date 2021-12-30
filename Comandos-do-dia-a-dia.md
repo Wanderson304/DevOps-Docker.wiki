@@ -33,7 +33,7 @@ docker rmi $(docker images -f dangling=true -q) <br>
 -- Limpando volumes esquecidos <br>
 docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup- volumes <br> 
 
--- Acesso o sistema dentro do container <br>
+-- Acessar o container <br>
 docker container attach [nome do container] <br>
 
 -- Exibir contaiber que estão rodando <br>
