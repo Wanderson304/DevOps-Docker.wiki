@@ -24,6 +24,9 @@ docker exec -ti nome_do_container bash <br>
 -- É como entar em outra instancia do docker mas com todos os arquivos da instância original. <br>
 docker attach -ti nome_do_container bash <br>
 
+-- Forçar a remoção de um contaiber <br>
+docker container rm -f [nome do container] <br>
+
 -- Apagar containers que já morreram <br>
 docker rm -v $(docker ps -a -q -f status=exited) <br>
 
