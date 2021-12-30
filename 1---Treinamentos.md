@@ -2,6 +2,7 @@
 **Treinamentos**
 
 [Doc Docker](https://docs.docker.com/) <br>
+[Dock Hub](https://hub.docker.com/) <br>
 [Doc Docker Labs ](https://labs.play-with-docker.com/) <br>
 
 1 - [Docker: nivelando conhecimento](https://www.youtube.com/watch?v=hCMcQfGb4cA&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=2) - OK<br>
