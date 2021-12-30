@@ -35,3 +35,9 @@ docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/
 
 -- Acesso o sistema dentro do container <br>
 docker container attach [nome do container] <br>
+
+-- Exibir contaiber que estão rodando <br>
+docker container ls  <br>
+
+-- Exibir container que já foram executados <br>
+docker container ls -a <br>
