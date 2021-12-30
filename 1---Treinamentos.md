@@ -8,7 +8,7 @@
 1 - [Docker: nivelando conhecimento](https://www.youtube.com/watch?v=hCMcQfGb4cA&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=2) - OK<br>
 2.1 - [Talk #3.1 - Docker](https://www.youtube.com/watch?v=w8oAUopLIlc&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=4) - OK <br>
 2.2 - [Talk #3.2 - Docker Compose](https://www.youtube.com/watch?v=kHqxQaxitZk&t=0s) - OK <br>
-3 - [Docker Arquitetura](https://www.youtube.com/watch?v=TbTR0Hpi96c&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=3) - ... <br>
+3 - [Docker Arquitetura](https://www.youtube.com/watch?v=TbTR0Hpi96c&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=3) - OK <br>
 4 - [Docker do zero - introdução a administração de containers](https://www.udemy.com/course/docker-introducao-a-administracao-de-containers/) <br>
 5 - [Docker para Desenvolvedores e Administradores de Redes](https://www.udemy.com/course/docker-para-desenvolvedores-e-administradores-de-redes/) <br>
 
