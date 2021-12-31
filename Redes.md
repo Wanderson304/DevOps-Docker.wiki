@@ -3,9 +3,10 @@
 [Doc de redes](https://docs.docker.com/network/) <br>
 
 [Entendendo a rede no Docker](https://stack.desenvolvedor.expert/appendix/docker/rede.html) <br>
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
+[Docker: Trabalhando com network](https://medium.com/dockerbr/docker-trabalhando-com-network-64d0bf66263f) <br>
+[Docker - class 04: Creating Networks (bridge)](https://www.youtube.com/watch?v=yQSBZoZWAbk) <br>
+[Conceitos rede Docker | Curso Docker #05](https://www.youtube.com/watch?v=YkLgYhVNPUY&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=5) <br>
+[Gerenciando redes Docker | Curso Docker #06](https://www.youtube.com/watch?v=5huKTRhI5x4) <br>
+[Como usar DNS em containers Docker | Curso Docker #07](https://www.youtube.com/watch?v=0OzLFvklZas&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=7) <br>
 
 **Outros**
