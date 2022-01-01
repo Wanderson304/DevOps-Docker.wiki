@@ -33,6 +33,9 @@ docker rm -v $(docker ps -a -q -f status=exited) <br>
 -- Apagar imagens soltas <br>
 docker rmi $(docker images -f dangling=true -q) <br>
 
+-- Apagar todos containers <br>
+docker rm -f $(docker container ls -a -q) <br>
+
 -- Limpando volumes esquecidos <br>
 docker run -v /var/run/docker.sock:/var/run/docker.sock -v /var/lib/docker:/var/lib/docker -rm martin/docker-cleanup- volumes <br> 
 
