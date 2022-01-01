@@ -1,6 +1,7 @@
 **Redes**
 
 [Doc de redes](https://docs.docker.com/network/) <br>
+[Doc Network CLI](https://docs.docker.com/engine/reference/commandline/network/) <br>
 
 [Entendendo a rede no Docker](https://stack.desenvolvedor.expert/appendix/docker/rede.html) <br>
 [Docker: Trabalhando com network](https://medium.com/dockerbr/docker-trabalhando-com-network-64d0bf66263f) <br>
