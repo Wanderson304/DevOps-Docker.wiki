@@ -12,6 +12,8 @@
 4 - [Docker do zero - introdução a administração de containers](https://www.udemy.com/course/docker-introducao-a-administracao-de-containers/) <br>
 5 - [Docker para Desenvolvedores e Administradores de Redes](https://www.udemy.com/course/docker-para-desenvolvedores-e-administradores-de-redes/) <br>
 
+Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/wiki/2.-Docker**) <br>
+
 **Outros**
 
 [Docker DCA](https://www.youtube.com/watch?v=U-GGoWq26C4&list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) <br>
