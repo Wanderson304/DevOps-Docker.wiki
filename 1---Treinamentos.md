@@ -2,6 +2,8 @@
 **Treinamentos**
 
 [Doc Docker](https://docs.docker.com/) <br>
+[Doc Docker get Started](https://docs.docker.com/get-started/) <br>
+[Guia Básico Docker](https://stack.desenvolvedor.expert/appendix/docker/oquee.html) <br>
 [Dock Hub](https://hub.docker.com/) <br>
 [Doc Docker Labs ](https://labs.play-with-docker.com/) <br>
 
