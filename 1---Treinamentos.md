@@ -21,6 +21,8 @@ Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/w
 [Docker DCA](https://www.youtube.com/watch?v=U-GGoWq26C4&list=PL4ESbIHXST_TJ4TvoXezA0UssP1hYbP9_) <br>
 [Ambiente perfeito de Docker com VSCode e WSL2](https://www.youtube.com/watch?v=a49gYcBwITc) <br>
 [Turbinando desenvolvimento com Docker no VSCode](https://www.youtube.com/watch?v=0X4of_kTadw) <br>
+[**Intensivão de Docker: Parte 01**](https://www.youtube.com/watch?v=xXMQRs-xZi4) <br>
+[**Intensivão de Docker: Parte 02**](https://www.youtube.com/watch?v=Z4fMBfGb-5c) <br>
 
 wandersonsilva <br>
 ja5555221
