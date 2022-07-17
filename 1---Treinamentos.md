@@ -27,5 +27,11 @@ Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/w
 [**Intensivão de Docker: Parte 02**](https://www.youtube.com/watch?v=Z4fMBfGb-5c) <br>
 [Como proteger um aplicativo Node.js em contêiner com Nginx, Let's Encrypt e Docker Compose](https://www.digitalocean.com/community/tutorials/how-to-secure-a-containerized-node-js-application-with-nginx-let-s-encrypt-and-docker-compose-pt) <br>
 
+[Meetup DataLab Docker: Construindo aplicações em Containers](https://www.youtube.com/watch?v=yGNCgHe1v_E) <br>
+[**Criando um ambiente com Docker e Docker Compose + Api + NodeJs + MongoDB**](https://www.youtube.com/watch?v=mxOKzS3zqHc&t=1s) <br>
+[]() <br>
+[]() <br>
+[]() <br>
+
 wandersonsilva <br>
 ja5555221
