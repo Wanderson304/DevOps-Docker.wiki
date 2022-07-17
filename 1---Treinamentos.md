@@ -29,7 +29,7 @@ Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/w
 
 [Meetup DataLab Docker: Construindo aplicações em Containers](https://www.youtube.com/watch?v=yGNCgHe1v_E) <br>
 [**Criando um ambiente com Docker e Docker Compose + Api + NodeJs + MongoDB**](https://www.youtube.com/watch?v=mxOKzS3zqHc&t=1s) <br>
-[**Ambiente perfeito de Docker com VSCode e WSL2**](https://www.youtube.com/watch?v=a49gYcBwITc&t=46s) <br>
+[**Ambiente perfeito de Docker com VSCode e WSL2**](https://www.youtube.com/watch?v=a49gYcBwITc&t=46s) - [[Top]] <br>
 
 wandersonsilva <br>
 ja5555221
