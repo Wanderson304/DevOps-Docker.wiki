@@ -8,4 +8,16 @@
 [Dockerfile parte 1 | Descomplicando o Docker](https://www.youtube.com/watch?v=bJUccjvkPg4) <br>
 [Dockerfile parte 2 | Descomplicando o Docker](https://www.youtube.com/watch?v=CSqY_Ofroxc) <br>
 
+[Time #2: Como criar imagens no [#DOCKER](https://www.youtube.com/hashtag/docker)](https://www.youtube.com/watch?v=hGoT467L9NY) <br>
+[Docker - Criando imagens](https://www.youtube.com/watch?v=t9kc5W1UaTA) <br>
+[Como fazer um Dockerfile otimizado para Golang](https://www.youtube.com/watch?v=uDCzxwFT2-w) <br>
+[Docker Tutorial #3 - Criando imagens de container com Dockerfiles](https://www.youtube.com/watch?v=pf7-3jHXEz0) <br>
+[CRIANDO UMA IMAGEM DOCKER](https://www.youtube.com/watch?v=qIGxp9k3b1w) <br>
+[Criando imagem docker com apache e php.](https://www.youtube.com/watch?v=TgEopJ5qBrw) <br>
+[Day-02 - 15 - Images e o commit | Descomplicando o Docker](https://www.youtube.com/watch?v=DX8p6KZdorc) <br>
+[Tudo em 1 só Container | Como criar imagem Docker com PHP, NGINX e SUPERVISOR e upar no Docker Hub](https://www.youtube.com/watch?v=YIme54Zu-mI) <br>
+[Criando Imagens no Docker (2020) - Docker para SysAdmin](https://www.youtube.com/watch?v=ohYVhZpITx4) <br>
+[**Docker + Github - Criando Imagens de Forma Automática**](https://www.youtube.com/watch?v=oSbH9Iz5U_0) - [[TOP]] <br>
+[COMO GERAR SUA PRÓPRIA IMAGEM NO DOCKER - DOCKERFILE](https://www.youtube.com/watch?v=deWO-hWvBG0) <br>
+
 **Outros**
