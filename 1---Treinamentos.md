@@ -14,7 +14,7 @@
 3 - [Docker Arquitetura](https://www.youtube.com/watch?v=TbTR0Hpi96c&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=3) - OK <br>
 4 - [Docker do zero - introdução a administração de containers](https://www.udemy.com/course/docker-introducao-a-administracao-de-containers/) <br>
 5 - [Docker para Desenvolvedores e Administradores de Redes](https://www.udemy.com/course/docker-para-desenvolvedores-e-administradores-de-redes/) <br>
-
+6 - [Docker para Desenvolvedores (com Docker Swarm e Kubernetes)](https://www.udemy.com/course/docker-para-desenvolvedores-com-docker-swarm-e-kubernetes/) <br>
 
 Vá para [Projetos](https://github.com/Wanderson304/DevOps-Docker/wiki/Projects) <br>
 Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/wiki/2.-Docker**) <br>
