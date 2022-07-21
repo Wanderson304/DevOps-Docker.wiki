@@ -7,6 +7,7 @@
 [Dock Hub](https://hub.docker.com/) <br>
 [Doc Docker Labs ](https://labs.play-with-docker.com/) <br>
 [Docker para SysAdmin](https://www.youtube.com/watch?v=kC5b3L2px5s&list=PLJwHfCjWXl7U5h0sZ-U6Nw4y9JdwTcPdm) <br>
+[Deploy de Sistema Go com Docker na AWS com ECS e no Google Cloud](https://www.youtube.com/watch?v=qIcSHpx2Z1Q) <br>
 
 1 - [Docker: nivelando conhecimento](https://www.youtube.com/watch?v=hCMcQfGb4cA&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=2) - OK<br>
 2.1 - [Talk #3.1 - Docker](https://www.youtube.com/watch?v=w8oAUopLIlc&list=PL6X1uOqoBPc2Io9ZLoqfTHTgD-zFRdvhZ&index=4) - OK <br>
