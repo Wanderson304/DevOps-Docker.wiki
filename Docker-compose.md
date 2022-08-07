@@ -3,10 +3,19 @@
 [Doc Docker Compose](https://docs.docker.com/compose/) <br>
 
 [Docker Compose na prática (Fácil)](https://www.youtube.com/watch?v=HxPz3eLnXZk) 
+[Aprenda a usar o Docker Compose](https://www.youtube.com/watch?v=wmDs9D3aBHk) <br>
+[Docker e Docker Compose do zero ao Deploy](https://www.youtube.com/watch?v=yb2udL9GG2U&t=3s) <br>
 [Curso de Docker - 12 Docker Compose](https://www.youtube.com/watch?v=qjbErW6l0Y0)
 [Docker Compose para Iniciantes: Minicurso Gratuito Completo!](https://www.youtube.com/watch?v=c57vlYjiKU4)
 [**Criando um ambiente com Docker e Docker Compose + Api + NodeJs + MongoDB**](https://www.youtube.com/watch?v=mxOKzS3zqHc)
 [Deploy do Docker compose para o Kubernetes](https://www.youtube.com/watch?v=gDHmxPlVRZ0)
 [Curso Docker Compose](https://www.youtube.com/watch?v=YySwaSv6mPo&list=PL2CDwGO3NdfNvDTyKX9H8hRoi-c8VVrz2)
 
+[Docker e docker-compose na prática](https://www.youtube.com/watch?v=YlYTnRRDRyM) <br>
+[Dicas rápidas para o docker-compose, por Fabio L. Janiszevski](https://www.youtube.com/watch?v=F48KPT8mpUU) <br>
+
 **Outros**
+
+[Ambiente de Desenvolvimento com Docker e Docker Compose | Master Class](https://www.youtube.com/watch?v=3Z7riTP0M14) <br>
+[Docker + ReactJS tutorial: Development to Production workflow + multi-stage builds + docker compose](https://www.youtube.com/watch?v=3xDAU5cvi5E&t=20s) <br>
+[How to dockerize NodeJS and MongoDB application using docker-compose](https://www.youtube.com/watch?v=vm3YfOHf_Cc&t=8s) <br>
