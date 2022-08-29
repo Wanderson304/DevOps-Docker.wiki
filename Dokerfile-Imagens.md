@@ -22,4 +22,4 @@
 
 **Outros**
 
-- Construir uma imagem a partir do Dockerfile: _docker build -t [nome-da-imagem] ._ (O ponto significa diretório atual) 
+- Construir uma imagem a partir do Dockerfile: _docker build -t [seu_user_docherhub/[nome-da-imagem] ._ (O ponto significa diretório atual) 
