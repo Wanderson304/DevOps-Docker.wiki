@@ -21,3 +21,5 @@
 [COMO GERAR SUA PRÓPRIA IMAGEM NO DOCKER - DOCKERFILE](https://www.youtube.com/watch?v=deWO-hWvBG0) <br>
 
 **Outros**
+
+- Construir uma imagem a partir do Dockerfile: _docker build -t [nome-da-imagem] ._ (O ponto significa diretório atual)
