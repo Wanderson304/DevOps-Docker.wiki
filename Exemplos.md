@@ -14,3 +14,7 @@ _Aqui iniciamos uma imagem do MySql que vai ter os dados pesrsistentes dentro do
 _Em [[-e MYSQL_ROOT_PASSWOR]] definimos a senha de root e em [[mysql:5.7]] a versão do MySql_
 
 docker run -it -d -p 3336:3306  -v $(pwd)/mysql:/var/lib/mysql -e MYSQL_ROOT_PASSWORD=roo -e explicit_defaults_for_timestamp=1  mysql:5.7 
+
+**Iniciando o MySql dentro do caminho /home/node/app e fazendo o bild na porta 3000 com o paramentro -p**
+
+docker run -p 3000:3000 -it -d -v $(pwd):/home/node/app minha-imagem-node
