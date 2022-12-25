@@ -23,4 +23,7 @@
 
 **Outros**
 
-- Construir uma imagem a partir do Dockerfile: _docker build -t [seu_user_docherhub/[nome-da-imagem] ._ (O ponto significa diretório atual) 
+- Construir uma imagem a partir do Dockerfile: _docker build -t [seu_user_docherhub/[nome-da-imagem] ._ 
+  (O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar) <br>
+- Construir uma imagem a partir do Dockerfile local: _docker image build -t [nome-da-imagem] ._ 
+  (O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar) <br>
