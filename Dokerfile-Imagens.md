@@ -29,7 +29,8 @@
   [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
 - Enviar imagem para o Dockerhub: <br>
   [[ 1º Fazer login do Dockerhub ]] <br>
-  docker login -u [[ seu_user_do_dockerhub ]] // para deslogar user [[ docker logout ]] <br>
+  docker login -u [[ seu_user_do_dockerhub ]] <br>
+  // para deslogar user [[ docker logout ]] <br>
   [[ 2º Adicionar uma tag a imagem: ]]<br>
   docker image tag [nome_da_imagem_que_vai_enviar] [seu_user_docker_huber]/[nome_da_imagem_que_vai_enviar]:[uma_tag] <br>
   [[ 3º Enviar a imagem para o seu Dockerhub: ]] <br>
