@@ -9,7 +9,7 @@
 [Dockerfile parte 1 | Descomplicando o Docker](https://www.youtube.com/watch?v=bJUccjvkPg4) <br>
 [Dockerfile parte 2 | Descomplicando o Docker](https://www.youtube.com/watch?v=CSqY_Ofroxc) <br>
 
-[Time #2: Como criar imagens no [#DOCKER]](https://www.youtube.com/hashtag/docker)](https://www.youtube.com/watch?v=hGoT467L9NY) <br>
+[Time #2: Como criar imagens no [#DOCKER]](https://www.youtube.com/watch?v=hGoT467L9NY) <br>
 [Docker - Criando imagens](https://www.youtube.com/watch?v=t9kc5W1UaTA) <br>
 [Como fazer um Dockerfile otimizado para Golang](https://www.youtube.com/watch?v=uDCzxwFT2-w) <br>
 [Docker Tutorial #3 - Criando imagens de container com Dockerfiles](https://www.youtube.com/watch?v=pf7-3jHXEz0) <br>
