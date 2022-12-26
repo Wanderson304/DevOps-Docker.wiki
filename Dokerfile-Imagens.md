@@ -25,8 +25,13 @@
 
 - Construir uma imagem a partir do Dockerfile: _docker build -t [seu_user_docherhub/[nome-da-imagem] ._ <br>
   [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
+
+- Construir uma imagem a partir do Dockerfile porém ignorando o cache: _docker build --no-cache -t [seu_user_docherhub/[nome-da-imagem] ._ <br>
+  [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
+
 - Construir uma imagem a partir do Dockerfile local: _docker image build -t [nome-da-imagem] ._ <br>
   [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
+
 - Enviar imagem para o Dockerhub: <br>
   [[ 1º Fazer login do Dockerhub ]] <br>
   docker login -u [[ seu_user_do_dockerhub ]] <br>
