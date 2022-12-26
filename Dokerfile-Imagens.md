@@ -27,7 +27,7 @@
   [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
 
 - Construir uma imagem a partir do Dockerfile porém ignorando o cache: _docker build --no-cache -t [seu_user_docherhub/[nome-da-imagem] ._ <br>
-  [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
+  [[(O --no-cache criara imagem do zero não reaproveitado o cache já armazenado)]] <br>
 
 - Construir uma imagem a partir do Dockerfile local: _docker image build -t [nome-da-imagem] ._ <br>
   [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
