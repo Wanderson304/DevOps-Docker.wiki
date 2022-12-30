@@ -12,3 +12,6 @@
 [Como usar DNS em containers Docker | Curso Docker #07](https://www.youtube.com/watch?v=0OzLFvklZas&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=7) <br>
 
 **Outros**
+
+[Docker and iptables](https://docs.docker.com/network/iptables/) <br>
+[]() <br>
