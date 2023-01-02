@@ -20,3 +20,4 @@
 [Ambiente de Desenvolvimento com Docker e Docker Compose | Master Class](https://www.youtube.com/watch?v=3Z7riTP0M14) <br>
 [Docker + ReactJS tutorial: Development to Production workflow + multi-stage builds + docker compose](https://www.youtube.com/watch?v=3xDAU5cvi5E&t=20s) <br>
 [How to dockerize NodeJS and MongoDB application using docker-compose](https://www.youtube.com/watch?v=vm3YfOHf_Cc&t=8s) <br>
+[[Communication between multiple docker-compose projects](https://stackoverflow.com/questions/38088279/communication-between-multiple-docker-compose-projects)](https://stackoverflow.com/questions/38088279/communication-between-multiple-docker-compose-projects) <br>
