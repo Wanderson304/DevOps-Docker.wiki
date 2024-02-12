@@ -6,4 +6,5 @@
 [Docker: 3 Formas de colocar sua aplicação em produção](https://www.youtube.com/watch?v=2Rc7S1ixrl0) <br>
 [Construção de um Cluster de Docker Swarm | Do zero até a Aplicação no AR!](https://www.youtube.com/watch?v=W7o30oi70Jk) <br>
 [Docker em Produção com Swarm e Kubernetes](https://www.youtube.com/watch?v=XcYdl7VZAH4) <br>
+[Docker do Zero: Criando uma aplicação com Docker até o Deploy](https://www.youtube.com/watch?v=F_pgDkErFIk) <br>
 
