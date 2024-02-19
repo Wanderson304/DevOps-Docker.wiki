@@ -24,5 +24,5 @@
 
 **Comandos**
 
-Acessar um container: docker-compose exec [[contaiber]] bash -  [[O Bash precisa estar instalado]] <br>
+Acessar um container: docker-compose exec [[nome_contaiber]] bash -  [[O Bash precisa estar instalado]] <br>
 
