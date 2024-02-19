@@ -24,6 +24,6 @@
 
 **Comandos**
 
-**Acessar um container:** docker-compose exec [[nome_contaiber]] bash -  [[O Bash precisa estar instalado]] <br>
-**Iniciar todos os containers:** docker compose start <br>
+**Acessar um container:** _docker-compose exec [[nome_contaiber]] bash -  [[O Bash precisa estar instalado]]_ <br>
+**Iniciar todos os containers:** _docker compose start_ <br>
 
