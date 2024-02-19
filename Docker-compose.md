@@ -1,7 +1,7 @@
 **Docker Compose**
 
 [Doc Docker Compose](https://docs.docker.com/compose/) <br>
-[Doc Docker Compose references](https://docs.docker.com/compose/compose-file/) <br>
+[Doc Docker Compose references](https://docs.docker.com/compose/reference/) <br>
 
 [Docker Compose na prática (Fácil)](https://www.youtube.com/watch?v=HxPz3eLnXZk) 
 [Aprenda a usar o Docker Compose](https://www.youtube.com/watch?v=wmDs9D3aBHk) <br>
