@@ -25,6 +25,7 @@
 **Comandos**
 
 **Acessar um container:** _docker-compose exec [[nome_contaiber]] bash -  [[O Bash precisa estar instalado]]_ <br>
+**listar todos os containers:** _docker-compose ps -a_ <br>
 **Iniciar todos os containers:** _docker-compose start_ <br>
 **Parar todos os containers:** _docker-compose stop_ <br>
 **Executar arquivo de imagem:** _docker-compose up -d_ <br>
