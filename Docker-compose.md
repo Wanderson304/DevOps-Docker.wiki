@@ -29,7 +29,6 @@
 **Iniciar todos os containers:** _docker-compose start_ <br>
 **Parar todos os containers:** _docker-compose stop_ <br>
 **Executar arquivo de imagem:** _docker-compose up -d_ <br>
-
 **Para e remove os containers:** _docker-compose down_ <br>
 **Mostra o logs do containers:** _docker-compose logs_ <br>
 **Define o números de réplicas de um container:** _docker-compose scale_ <br>
