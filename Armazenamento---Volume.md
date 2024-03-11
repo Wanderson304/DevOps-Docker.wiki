@@ -10,4 +10,11 @@
 [Entendendo volumes Docker de uma vez por todas | Curso Docker #09](https://www.youtube.com/watch?v=StQYXkFgeeA) <br>
 [Volume (volume) de uso básico do Docker para gerenciar dados de aplicativos](https://www.codetd.com/pt/article/12944396) <br>
 
+**Persistência de dados**
+
+[Persistência de dados](https://www.youtube.com/watch?v=2S3XDGlYD4g&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=2) - [[TOP]] <br>
+[Docker: Persistência de Dados e Configurações](https://docker-unleashed.readthedocs.io/aula2.html#aula-2-docker-persistencia-de-dados-e-configuracoes) <br>
+
 **Outros**
+
+[????]() <br>
