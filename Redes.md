@@ -11,7 +11,7 @@
 [Gerenciando redes Docker | Curso Docker #06](https://www.youtube.com/watch?v=5huKTRhI5x4) <br>
 [Como usar DNS em containers Docker | Curso Docker #07](https://www.youtube.com/watch?v=0OzLFvklZas&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=7) <br>
 
-[Docker - aula 04: Criando Redes (bridge). Como criar redes no Docker? Docker faz NAT?](https://www.youtube.com/watch?v=yQSBZoZWAbk) <br>
+[Docker - aula 04: Criando Redes **(bridge)**. Como criar redes no Docker? Docker faz NAT?](https://www.youtube.com/watch?v=yQSBZoZWAbk) <br>
 [Live de containers - Redes em containers Docker na Prática](https://www.youtube.com/watch?v=1lDACNgWyHM) <br>
 [Dominando o Docker Network: Conectando containers da maneira ce](https://www.youtube.com/watch?v=PyQxzZrdGHk) <br>
 [Rede no Docker, você precisa saber disso o quanto antes](https://www.youtube.com/watch?v=_Mhg3UbkAbs) <br>
