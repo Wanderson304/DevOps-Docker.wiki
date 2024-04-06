@@ -3,6 +3,7 @@
 [Doc Gerenciamento de dados no Docker](https://docs.docker.com/storage/) <br>
 [Doc Volumes](https://docs.docker.com/storage/volumes/) <br>
 
+[Gerenciando Discos/Volumes](https://www.youtube.com/watch?v=PKzmlOygdXY&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=18) <br>
 [Entendendo armazenamento no Docker](https://stack.desenvolvedor.expert/appendix/docker/armazenamento.html) <br>
 [Como funciona volumes em containers Docker | Curso Docker #08](https://www.youtube.com/watch?v=Y02f4hj0yDU&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=8) <br>
 [Entendendo volumes Docker de uma vez por todas | Curso Docker #09](https://www.youtube.com/watch?v=StQYXkFgeeA&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=9) <br>
