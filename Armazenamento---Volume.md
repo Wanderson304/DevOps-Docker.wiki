@@ -11,6 +11,7 @@
 [Utilizando volumes no Docker](https://www.youtube.com/watch?v=gU_3fW2VFPc) <br>
 [Entendendo volumes Docker de uma vez por todas | Curso Docker #09](https://www.youtube.com/watch?v=StQYXkFgeeA) <br>
 [Volume (volume) de uso básico do Docker para gerenciar dados de aplicativos](https://www.codetd.com/pt/article/12944396) <br>
+[Como usar corretamente Docker Volumes | Nunca mais perca seus dados em containers](https://www.youtube.com/watch?v=x0nmvY0m9HY) <br>
 
 **Persistência de dados**
 
