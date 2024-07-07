@@ -1,5 +1,6 @@
 **Projects** 
 
+[Implementando microsserviços conteinerizados com Docker, Node e Nginx](https://www.youtube.com/watch?v=RQ1PgFXBK5w) <br>
 [Aplicações Escaláveis na Prática (Infraestrutura)](https://www.youtube.com/watch?v=kHBRtiT6Qpw&list=PLXzx948cNtr9_r4bXEWL-gd2nIwqsjiod&index=1) - [[Maratonar]] - <br>
 [Como construir uma aplicação com Docker?](https://blog.geekhunter.com.br/docker-na-pratica-como-construir-uma-aplicacao/) <br>
 [How To Build a Node.js Application with Docker](https://www.digitalocean.com/community/tutorials/how-to-build-a-node-js-application-with-docker) <br>
