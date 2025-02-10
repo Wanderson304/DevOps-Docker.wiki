@@ -6,7 +6,7 @@
 [Gerenciando Discos/Volumes e liberando espaço](https://www.youtube.com/watch?v=PKzmlOygdXY&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=18) <br>
 [Entendendo armazenamento no Docker](https://stack.desenvolvedor.expert/appendix/docker/armazenamento.html) <br>
 [Como funciona volumes em containers Docker | Curso Docker #08](https://www.youtube.com/watch?v=Y02f4hj0yDU&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=8) <br>
-[Trabalhando com volumes](https://www.youtube.com/watch?v=2S3XDGlYD4g&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=3) <br>
+[Trabalhando com volumes](https://www.youtube.com/watch?v=2S3XDGlYD4g&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=3) - [[TOP]]<br>
 
 [Entendendo volumes Docker de uma vez por todas | Curso Docker #09](https://www.youtube.com/watch?v=StQYXkFgeeA&list=PLg7nVxv7fa6dxsV1ftKI8FAm4YD6iZuI4&index=9) <br>
 [03 - Conceito geral de Volumes no Docker](https://bernardolankheet.medium.com/03-conceito-geral-de-volumes-no-docker-6d8b08abdc2a) <br>
