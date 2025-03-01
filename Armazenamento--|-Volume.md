@@ -36,5 +36,10 @@
 <br>
 
 - Criar um container com um volume chamado dados no modo somente leitura no container<br>
+- O volume dados será criado no host local  no caminho /home/root
+- E no container o volume será criado em / (basta digitar ls para localisar o volume dados) <br>
+- Tudo que você salvar no volume Dados será encontrado no container e vice-versa <br>
+[[docker run -it --rm --name=server -v /home/root/dados/:/dados:ro ubuntu]]
 
+<br>
 
