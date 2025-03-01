@@ -30,6 +30,7 @@ Iniciar um container em uma porta especifica <br>
 Iniciar um container em uma rede especifica <br>
 - Cuidado aqui ele pega uma porta aleatória <br>
 [[docker run --rm --name=apache --network="host" -P httpd]]
+[Referencia](https://www.youtube.com/watch?v=TQF_Sz_o9uc&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=3) <br>
 
 
 
