@@ -20,7 +20,7 @@
 
 [Docker and iptables](https://docs.docker.com/network/iptables/) <br>
 
-**COmandos**
+**Comandos**
 
 Iniciar um container em uma porta especifica <br>
 - Conecta a porta 80 do host local a na porta 80 do container <br>
