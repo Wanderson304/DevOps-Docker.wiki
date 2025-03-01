@@ -20,3 +20,9 @@
 
 [Docker and iptables](https://docs.docker.com/network/iptables/) <br>
 
+**COmandos**
+
+Iniciar um container em uma rede especifica <br>
+- docker run --rm --name=apache --network="host" -P httpd
+
+
