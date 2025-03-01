@@ -26,6 +26,7 @@ Iniciar um container em uma porta especifica <br>
 - docker run --rm --name=apache -p 80:80 httpd
 
 Iniciar um container em uma rede especifica <br>
+Cuidado aqui ele pega uma porta aleatória <br>
 - docker run --rm --name=apache --network="host" -P httpd
 
 
