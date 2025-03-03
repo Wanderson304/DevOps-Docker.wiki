@@ -73,6 +73,10 @@ Remover uma imagem
 - remove uma imagem especifica <br>
 [[docker image rm nome da imagem]]
 
+Remove todas as imagens localmente
+- Cuidado isso apaga as imagens armazenada localmente <br>
+[[docker container rm -f $(docker container ls -aq)]] <br>
+
 
 
   
