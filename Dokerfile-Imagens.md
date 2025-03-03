@@ -51,6 +51,14 @@ Localizar/pesquisar uma imagem especifica | pesquisa <br>
 - Pesquisa por uma imagem existente <br>
 [[docker image ls | grep nome_ou_parte_do_nome ]] <br>
 
+Exportar imagem
+- Imagem será compactada para .tar <br>
+[[docker save nome_da_imagem > caminho_do_local_da_imagem]]
+
+Importar 
+- Imagem será descompactada de um arquivo .tar <br>
+[[docker load < caminho_do_local_da_imagem]] <br>
+
 
 
   
