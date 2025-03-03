@@ -42,4 +42,10 @@
   docker image tag [nome_da_imagem_que_vai_enviar] [seu_user_docker_huber]/[nome_da_imagem_que_vai_enviar]:[uma_tag] <br>
   [[ 3º Enviar a imagem para o seu Dockerhub: ]] <br>
   docker image push [seu_user_docker_huber]/[nome_da_imagem_que_vai_enviar]:[a_tag_da_imagem] <br>
+
+Criar uma imagem a partir d eoutra
+- Toda estrutura será copiada e criado um novo ID <br>
+[[docker commit imagem_existnte nome_da_nova_imagem]]
+
+
   
