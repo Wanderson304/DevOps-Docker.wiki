@@ -15,7 +15,7 @@
 Executar comandos dentro do container.
 - Por dentro do host onde o Docker estar instalado é possível <br>
 - Enviar comandos para qualquer Container <br>
-[[ docker exec Nome_COntainer comando]] 
+[[ docker exec Nome_Container comando]] 
 
 **Outros**
 
