@@ -53,11 +53,13 @@ Localizar/pesquisar uma imagem especifica | pesquisa <br>
 
 Exportar imagem
 - Imagem será compactada para .tar <br>
-[[docker save nome_da_imagem > caminho_do_local_da_imagem]]
+- Você deve definir com qual nome a imagem será salva 
+- a extensão que deve ser usada é .tar
+[[docker save nome_da_imagem > /caminho_do_local_da_imagem/nome_salvo.tar]]
 
 Importar 
 - Imagem será descompactada de um arquivo .tar <br>
-[[docker load < caminho_do_local_da_imagem]] <br>
+[[docker load < /caminho_do_local_da_imagem/nome_salvo.tar]] <br>
 
 
 
