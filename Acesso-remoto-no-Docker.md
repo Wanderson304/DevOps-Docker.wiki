@@ -10,6 +10,13 @@
 [????]() <br>
 [????]() <br>
 
+**Comandos**
+
+Executar comandos dentro do container.
+- Por dentro do host onde o Docker estar instalado é possível <br>
+- Enviar comandos para qualquer Container <br>
+[[ docker exec Nome_COntainer comando]] 
+
 **Outros**
 
 [List IP tables in Docker Container](https://unix.stackexchange.com/questions/459206/list-ip-tables-in-docker-container) <br>
