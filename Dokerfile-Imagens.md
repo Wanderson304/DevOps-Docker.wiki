@@ -45,7 +45,7 @@
 
 Criar uma imagem a partir d eoutra
 - Toda estrutura será copiada e criado um novo ID <br>
-[[docker commit imagem_existnte nome_da_nova_imagem]]
+[[docker commit imagem_existente nome_da_nova_imagem]]
 
 
   
