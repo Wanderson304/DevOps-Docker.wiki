@@ -61,6 +61,14 @@ Importar
 - Imagem será descompactada de um arquivo .tar <br>
 [[docker load < /caminho_do_local_da_imagem/nome_salvo.tar]] <br>
 
+Localizar uma imagem especifica usando o nome ou parte do nome <br>
+- Você pode digitar o nome completo da imagem ou parte dele uma letra que contem o nome da imagem procurada <br>
+docker ps -a | grep nome_da_imagem
+
+Localizar um container especifico usando o nome ou parte do nome <br>
+- Você pode digitar o nome completo do container ou parte dele uma letra que contem o nome da imagem procurada <br>
+docker container ls -a | grep nome_da_imagem
+
 
 
   
