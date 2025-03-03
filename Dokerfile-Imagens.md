@@ -69,6 +69,10 @@ Localizar um container especifico usando o nome ou parte do nome <br>
 - Você pode digitar o nome completo do container ou parte dele uma letra que contem o nome da imagem procurada <br>
 docker container ls -a | grep nome_da_imagem
 
+Remover uma imagem
+- remove uma imagem especifica <br>
+[[docker image rm nome da imagem]]
+
 
 
   
