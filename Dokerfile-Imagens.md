@@ -47,5 +47,10 @@ Criar uma imagem a partir d eoutra
 - Toda estrutura será copiada e criado um novo ID <br>
 [[docker commit imagem_existente nome_da_nova_imagem]]
 
+Localizar/pesquisar uma imagem especifica | pesquisa <br>
+- Pesquisa por uma imagem existente <br>
+[[docker image ls | grep nome_ou_parte_do_nome ]] <br>
+
+
 
   
