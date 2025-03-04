@@ -7,6 +7,12 @@
 
 **Outros**
 
-**Exibir log de um container:** _docker logs [[container]] <br>
+Exibir log de um container 
+- Examinar lohs de um container <br>
+[[docker logs nome_container]]<br>
+
+Exibir estrutura e informações de um container
+- Abri detalhe em um arquivo .json <br>
+[[docker inspect nome_container]]
 
 
