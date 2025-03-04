@@ -82,7 +82,8 @@ Remove todos os imagens localmente
 [[docker container rm -f $(docker container ls -aq)]] <br>
 
 Gerar/copilar uma imagem com base em um arquivo Dockerfile 
-- o arquivo Dockerfile, no exemplo Dockerfile_dev, precisar estar no diretório onde o comando será executado <br>
+- O arquivo Dockerfile, no exemplo Dockerfile_dev, precisar estar no diretório onde o comando será executado <br>
+- Para gerar uma imagem sem usar o cahce use o parametro --no-cache, logo após o biuld <br>
 [[docker build -f Dockerfile_dev -t php_mysqli:7.2-apache .]]
 
 
