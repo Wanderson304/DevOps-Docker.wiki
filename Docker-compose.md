@@ -26,9 +26,11 @@
 **Comandos**
 
 Executar arquivo de imagem:  <br>
+[[Roda em primeiro plano]] <br>
 docker-compose up
 
 Executar arquivo de imagem: <br>
+[[Roda em segundo plano]] <br>
 docker-compose up -d
 
 Acessar um container: <br>
