@@ -22,7 +22,6 @@
 8 - [Docker - Dominando a Criação e o Gerenciamento de Containers](https://www.udemy.com/course/docker-dominando-a-criacao-e-o-gerenciamento-de-containers/?couponCode=2021PM25) <br>
 
 Vá para [Projetos](https://github.com/Wanderson304/DevOps-Docker/wiki/Projects) <br>
-Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/wiki/2-Docker**) <br>
 
 **Outros**
 
