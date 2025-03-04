@@ -25,13 +25,32 @@
 
 **Comandos**
 
-**Executar arquivo de imagem:** _docker-compose up <br>
-**Executar arquivo de imagem:** _docker-compose up -d_ <br>
-**Acessar um container:** _docker-compose exec [[nome_contaiber]] bash -  [[O Bash precisa estar instalado]]_ <br>
-**listar todos os containers:** _docker-compose ps -a_ <br>
-**Iniciar todos os containers:** _docker-compose start_ <br>
-**Parar todos os containers:** _docker-compose stop_ <br>
-**Para e remove os containers:** _docker-compose down_ <br>
-**Mostra o logs do containers:** _docker-compose logs_ <br>
-**Define o números de réplicas de um container:** _docker-compose scale_ <br>
+Executar arquivo de imagem:  <br>
+docker-compose up
+
+Executar arquivo de imagem: <br>
+docker-compose up -d
+
+Acessar um container: <br>
+[[O Bash precisa estar instalado]] <br>
+docker-compose exec [[nome_contaiber]] bash 
+
+listar todos os containers: <br>
+docker-compose ps -a
+
+Iniciar todos os containers:  <br>
+docker-compose start
+
+Parar todos os containers: <br>
+docker-compose stop
+
+Para e remove os containers: <br>
+docker-compose down
+
+Mostra o logs do containers: <br>
+docker-compose logs
+
+Define o números de réplicas de um container: <br>
+docker-compose scale
+
 
