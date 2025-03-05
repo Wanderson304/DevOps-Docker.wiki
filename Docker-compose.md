@@ -59,3 +59,4 @@ Executar um comando dentro de um container <br>
 Docker-compose run container comando 
 
 
+
