@@ -56,6 +56,6 @@ Define o números de réplicas de um container: <br>
 docker-compose scale
 
 Executar um comando dentro de um container <br>
-Docker-compose run comando 
+Docker-compose run container comando 
 
 
