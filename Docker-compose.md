@@ -58,5 +58,8 @@ docker-compose scale
 Executar um comando dentro de um container <br>
 Docker-compose run container comando 
 
+Derruba tudo e sobe os serviços novamente <br>
+docker compose down
+
 
 
