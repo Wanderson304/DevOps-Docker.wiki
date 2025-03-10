@@ -1,9 +1,10 @@
 
 **Treinamentos**
 
-[Doc Docker get Started](https://docs.docker.com/get-started/) <br>
 [Doc Docker](https://docs.docker.com/) <br>
+[Doc Docker get Started](https://docs.docker.com/get-started/) <br>
 [Docker CLI](https://docs.docker.com/engine/reference/run/) <br>
+
 [Reference documentation](https://docs.docker.com/reference/) <br>
 [Guia Básico Docker](https://stack.desenvolvedor.expert/appendix/docker/oquee.html) <br>
 [Dock Hub](https://hub.docker.com/) <br>
