@@ -25,7 +25,7 @@
 [How to dockerize NodeJS and MongoDB application using docker-compose](https://www.youtube.com/watch?v=vm3YfOHf_Cc&t=8s) <br>
 [Communication between multiple docker-compose projects](https://stackoverflow.com/questions/38088279/communication-between-multiple-docker-compose-projects) - [[TOP]] <br>
 
-**Exemplos de arquivo**
+**Exemplos de arquivos compose**
 
 [Docker compose Wordpress](https://github.com/marcelogomesrp/curso_docker/tree/main/12_docker_compose) <br>
 
