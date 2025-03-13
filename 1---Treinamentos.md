@@ -8,7 +8,7 @@
 [Reference documentation](https://docs.docker.com/reference/) <br>
 [Guia Básico Docker](https://stack.desenvolvedor.expert/appendix/docker/oquee.html) <br>
 [Dock Hub](https://hub.docker.com/) <br>
-[Doc Docker Labs ](https://labs.play-with-docker.com/) - [[Laboratório On-line de Docker]]<br>
+[Doc Docker Labs ](https://labs.play-with-docker.com/) - [[Laboratório On-line de Docker]] / SSO com GitHube <br>
 
 Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/wiki/2-Docker**) <br>
 
