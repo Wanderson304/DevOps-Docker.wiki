@@ -4,6 +4,7 @@
 [Doc Docker Compose references](https://docs.docker.com/compose/reference/) <br>
 [Como Instalar Docker no CentOS + Docker Compose](https://www.hostinger.com.br/tutoriais/como-instalar-docker-compose-centos) - [[TOP]] <br>
 
+[Curso de Docker - 12 Docker Compose](https://www.youtube.com/watch?v=qjbErW6l0Y0&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=12) <br>
 [Aprenda a usar o Docker Compose](https://www.youtube.com/watch?v=wmDs9D3aBHk) - [[Base]] - OK <br>
 [Docker Compose na prática (Fácil)](https://www.youtube.com/watch?v=HxPz3eLnXZk) - [[Base]] - OK <br>
 [Docker e Docker Compose do zero ao Deploy](https://www.youtube.com/watch?v=yb2udL9GG2U&t=3s) - ... <br>
