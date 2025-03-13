@@ -3,6 +3,7 @@
 [Doc de redes](https://docs.docker.com/network/) <br>
 [Doc Network CLI](https://docs.docker.com/engine/reference/commandline/network/) <br>
 
+[Docker network - comunicação entre containers](https://www.youtube.com/watch?v=ZKqcKU1itnU&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=11) <br>
 [O funcionamento de Docker Network](https://pt.stackoverflow.com/questions/221398/o-funcionamento-de-docker-network) <br>
 [Entendendo a rede no Docker](https://stack.desenvolvedor.expert/appendix/docker/rede.html) <br>
 [Docker: Trabalhando com network](https://medium.com/dockerbr/docker-trabalhando-com-network-64d0bf66263f) <br>
