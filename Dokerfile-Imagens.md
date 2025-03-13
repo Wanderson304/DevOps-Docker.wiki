@@ -10,6 +10,7 @@
 
 [Dockerfile parte 1 | Descomplicando o Docker](https://www.youtube.com/watch?v=bJUccjvkPg4) <br>
 [Dockerfile parte 2 | Descomplicando o Docker](https://www.youtube.com/watch?v=CSqY_Ofroxc) <br>
+[Compartilhe suas imagens com o mundo - Docker Hub](https://www.youtube.com/watch?v=dHlQticyiKw&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=13) <br>
 
 [Time #2: Como criar imagens no [#DOCKER]](https://www.youtube.com/watch?v=hGoT467L9NY) <br>
 [Docker - Criando imagens](https://www.youtube.com/watch?v=t9kc5W1UaTA) <br>
