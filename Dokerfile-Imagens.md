@@ -24,6 +24,7 @@
 [**Docker + Github - Criando Imagens de Forma Automática**](https://www.youtube.com/watch?v=oSbH9Iz5U_0) - [[TOP]] <br>
 [COMO GERAR SUA PRÓPRIA IMAGEM NO DOCKER - DOCKERFILE](https://www.youtube.com/watch?v=deWO-hWvBG0) <br>
 [Curso de Docker - 17 O Docker ocupando todo espaço em disco](https://www.youtube.com/watch?v=PKzmlOygdXY&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=19) - [[TOP]] <br>
+[Cópiar arquivo do container para o host](https://www.youtube.com/watch?v=pLXLA-r1OsE&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=18) - [[Em 06:40]] <br>
 
 **Outros**
 
