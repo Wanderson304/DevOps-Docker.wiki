@@ -25,6 +25,7 @@
 [COMO GERAR SUA PRÓPRIA IMAGEM NO DOCKER - DOCKERFILE](https://www.youtube.com/watch?v=deWO-hWvBG0) <br>
 [Verificar espaço no servidor que está sendo usado por imagens do Docker](https://www.youtube.com/watch?v=PKzmlOygdXY&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=19) - [[TOP]]  <br>
 [Cópiar arquivo do container para o host](https://www.youtube.com/watch?v=pLXLA-r1OsE&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=18) - [[Em 06:40]] <br>
+[Utilizando ARG, ENV e IF no Dockerfile](https://www.youtube.com/watch?v=svuMc7LB2k0&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=19) <br>
 
 **Outros**
 
