@@ -2,6 +2,7 @@
 
 [Doc Geral](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-registry/) <br>
 
+[Docker registry com SSL e Interface Web](https://www.youtube.com/watch?v=GrXDWNhMUzc&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=18) <br>
 [Criando o seu Docker Registry | Descomplicando o Docker V1](https://www.youtube.com/watch?v=ndoF1VUFnWY) <br>
 [Docker REGISTRY TUTORIAL (repositorio de contenedores) DOCKER CURSO ](https://www.youtube.com/watch?v=htZ1oTKE2qI) <br>
 
