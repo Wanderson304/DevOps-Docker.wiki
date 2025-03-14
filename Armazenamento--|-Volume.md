@@ -28,7 +28,7 @@
 **Comandos**
 
 Criar um container com um volume chamado dados no modo leitura e escrita no container<br>
-- O volume dados será criado no host local  no caminho /home/root
+- O volume dados será criado no host local  no caminho /home/root <br>
 - E no container o volume será criado em / (basta digitar ls para localisar o volume dados) <br>
 - Tudo que você salvar no volume Dados será encontrado no container e vice-versa <br>
 [[docker run -it --rm --name=server -v /home/root/dados/:/dados ubuntu]]
@@ -36,10 +36,14 @@ Criar um container com um volume chamado dados no modo leitura e escrita no cont
 <br>
 
 Criar um container com um volume chamado dados no modo somente leitura no container<br>
-- O volume dados será criado no host local  no caminho /home/root
+- O volume dados será criado no host local  no caminho /home/root <br>
 - E no container o volume será criado em / (basta digitar ls para localisar o volume dados) <br>
 - Tudo que você salvar no volume Dados será encontrado no container e vice-versa <br>
 [[docker run -it --rm --name=server -v /home/root/dados/:/dados:ro ubuntu]]
 
 <br>
+
+Inspecionar um volume <br>
+- Verificar detalhes de um volume  <br>
+[[docker volume inspect nome_volume]]
 
