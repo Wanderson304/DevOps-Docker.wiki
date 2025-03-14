@@ -23,6 +23,7 @@
 [Criando Imagens no Docker (2020) - Docker para SysAdmin](https://www.youtube.com/watch?v=ohYVhZpITx4) <br>
 [**Docker + Github - Criando Imagens de Forma Automática**](https://www.youtube.com/watch?v=oSbH9Iz5U_0) - [[TOP]] <br>
 [COMO GERAR SUA PRÓPRIA IMAGEM NO DOCKER - DOCKERFILE](https://www.youtube.com/watch?v=deWO-hWvBG0) <br>
+[Curso de Docker - 17 O Docker ocupando todo espaço em disco](https://www.youtube.com/watch?v=PKzmlOygdXY&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=19) - [[TOP]] <br>
 
 **Outros**
 
