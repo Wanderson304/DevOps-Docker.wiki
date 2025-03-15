@@ -23,3 +23,5 @@
 [Docker em Produção com Swarm e Kubernetes](https://www.youtube.com/watch?v=XcYdl7VZAH4) <br>
 [Docker do Zero: Criando uma aplicação com Docker até o Deploy](https://www.youtube.com/watch?v=F_pgDkErFIk) <br>
 
+Siga para certificação [Docker Certified Associate (DCA)]() <br>
+
