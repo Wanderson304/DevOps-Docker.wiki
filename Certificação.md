@@ -2,6 +2,8 @@
 
 **Docker Certified Associate (DCA)**
 
+[O guia definitivo de certificação Docker (DCA) para 2023](https://kodekloud.com/blog/docker-certified-associate-guide/) <br>
+
 [Docker Certification Associate (DCA) Certification Test 2022](https://www.udemy.com/course/docker-certification-associate-dca-test-2021/) <br>
 
 [Docker Certification Associate (DCA) Certification Test 2022](https://www.udemy.com/course/docker-certification-associate-dca-test-2021/) <br>
