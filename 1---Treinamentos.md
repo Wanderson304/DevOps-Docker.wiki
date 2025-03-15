@@ -25,6 +25,7 @@ Associado a [DevOps-Geral Docker](https://github.com/Wanderson304/DevOps-Geral/w
 6 - [Docker para Desenvolvedores (com Docker Swarm e Kubernetes)](https://www.udemy.com/course/docker-para-desenvolvedores-com-docker-swarm-e-kubernetes/) <br>
 7 - [Docker for Node.js Projects From a Docker Captain]( https://www.udemy.com/course/docker-mastery-for-nodejs/) <br>
 8 - [Docker - Dominando a Criação e o Gerenciamento de Containers](https://www.udemy.com/course/docker-dominando-a-criacao-e-o-gerenciamento-de-containers/?couponCode=2021PM25) <br>
+9 - [Docker Dominado: Aprenda do Zero ao Avançado Adm Containers](https://www.udemy.com/course/docker-dominado-do-zero-ao-avancado-administrando-docker-containers/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_1031811_._pd__._&matchtype=&gad_source=1&gclid=Cj0KCQjwytS-BhCKARIsAMGJyzpL3Y1O5Q9GpHtsp6Y-3JCetmIglrtLxysUi0qzGKgBRG-rKiSplY4aAiwcEALw_wcB&couponCode=2021PM25) <br>
 
 Vá para [Projetos](https://github.com/Wanderson304/DevOps-Docker/wiki/Projects) <br>
 
