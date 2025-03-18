@@ -3,6 +3,7 @@
 
 [Comandos mais usados](https://woliveiras.com.br/posts/comandos-mais-utilizados-no-docker/) <br>
 
+- Exibir informações do cluster: _docker system info_ <br>
 - Pesquisar por uma imagem: _docker search [nome da sua imagem]_ <br>
 - Baixar uma imagem: docker _image pull [nome da imagem]_ <br>
 - listar imagens: _docker container ls_ <br>
