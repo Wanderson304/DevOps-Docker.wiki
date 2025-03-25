@@ -29,7 +29,7 @@
 - [[Iniciar todos os containers]] do servidor: [[docker container start  $(docker container ls -aq)]] <br>
 - [[Parar]] um container: _docker stop [id_do_container]_ <br>
 - [[Parar todos os containers]] do servidor: [[docker container stop  $(docker container ls -aq)]] <br>
-- Acessar um container: _docker attach (id_container ou nome_container)_** <br>
+- Acessar um container: _docker container attach (id_container ou nome_container)_** <br>
 - Acessar um container em modo interativo: _docker exec -it CONTAINER_ID /bin/bash_ - [[Com bash]]<br>
 - Acessar um container em modo interativo: _docker exec -it CONTAINER_ID /bin/sh_ - [[Com sh]]<br>
 - Acessar um container em modo interativo sem permissão de root: _docker exec -u [usuario] -it CONTAINER_ID /bin/bash _ - [[bash ou sh]]<br>
