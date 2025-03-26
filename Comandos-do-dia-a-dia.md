@@ -7,7 +7,7 @@
 - Pesquisar por uma imagem: _docker search [nome da sua imagem]_ <br>
 - Baixar uma imagem: docker _image pull [nome da imagem]_ <br>
 - listar imagens: _docker container ls_ <br>
-- Iniciar uma imagem em um container, após baixa-la: docker run -d nome_da_imagem  <br>
+- Iniciar uma imagem em um container, após baixa-la: docker run -d nome_repositorio/nome_da_imagem  <br>
 [[Pode adicionar outros argumentos como rede, volumes e etc...]]
 
 - listar networks: _docker network ls_ <br>
