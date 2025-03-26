@@ -24,7 +24,7 @@
 **Comandos**
 
 Iniciar um container em uma porta especifica <br>
-- Conecta a porta 80 do host local a na porta 80 do container <br>
+- Conecta a porta 80 do host local na porta 80 do container <br>
 [[docker run --rm --name=apache -p 80:80 httpd]] <br>
 [Referencia](https://www.youtube.com/watch?v=TQF_Sz_o9uc&list=PLN_FLtIvNW0mo63rPdFBgL_UP5wF5eWLT&index=3) <br>
 
