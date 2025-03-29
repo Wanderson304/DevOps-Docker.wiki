@@ -12,3 +12,5 @@
 [Docker Certified Associate Practice Exam (DCA) Certification](https://www.udemy.com/course/docker-certified-associate-practice-exam-dca-certification/) 
 <br>
 [Docker Certification Associate (DCA) Certification Test 2022](https://www.udemy.com/course/docker-certification-associate-dca-test-2021/) <br>
+
+[[Siga para prova Docker Certified Associate]]
