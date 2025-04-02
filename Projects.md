@@ -22,6 +22,7 @@
 [Construção de um Cluster de Docker Swarm | Do zero até a Aplicação no AR!](https://www.youtube.com/watch?v=W7o30oi70Jk) <br>
 [Docker em Produção com Swarm e Kubernetes](https://www.youtube.com/watch?v=XcYdl7VZAH4) <br>
 [Docker do Zero: Criando uma aplicação com Docker até o Deploy](https://www.youtube.com/watch?v=F_pgDkErFIk) <br>
+[Docker: Administração de Containers – DCA](https://4linux.com.br/cursos/treinamento/docker-administracao-de-containers-dca/) <br>
 
 Siga para certificação [Docker Certified Associate (DCA)](https://github.com/Wanderson304/DevOps-Docker/wiki/Certifica%C3%A7%C3%A3o) <br>
 
