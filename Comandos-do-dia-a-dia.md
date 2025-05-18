@@ -2,7 +2,8 @@
 **Comandos do dia a dia**
 
 [Comandos mais usados](https://woliveiras.com.br/posts/comandos-mais-utilizados-no-docker/) <br>
-[Mastering Docker Commands](https://www.linkedin.com/posts/ahmedalibutt_docker-basic-command-activity-7313855357691346944-pau3?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]]
+[Mastering Docker Commands](https://www.linkedin.com/posts/ahmedalibutt_docker-basic-command-activity-7313855357691346944-pau3?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]] <br>
+[Comandos explicados](https://www.linkedin.com/posts/ahmedalibutt_docker-notes-activity-7329751353696645121-NurL?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]]
 
 - Exibir informações do cluster: _docker system info_ <br>
 - Pesquisar por uma imagem: _docker search [nome da sua imagem]_ <br>
