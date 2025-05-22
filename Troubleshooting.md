@@ -8,8 +8,11 @@
 **Outros**
 
 Exibir log de um container 
-- Examinar lohs de um container <br>
-[[docker logs nome_container]]<br>
+- Examinar logs de um container <br>
+[[docker logs nome_container]]
+
+- Exibir tamanho da imagem <br>
+[[docker image history nome_imagem]]
 
 Exibir estrutura e informações de um container
 - Abri detalhe em um arquivo .json <br>
