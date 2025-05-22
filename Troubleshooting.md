@@ -7,7 +7,7 @@
 
 **Outros**
 
-Exibir log de um container 
+Exibir log de uma imagem ou  container 
 - Examinar logs de um container <br>
 [[docker logs nome_container]]
 
