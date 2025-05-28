@@ -7,6 +7,9 @@
 
 **Outros**
 
+Local padrão de arquivos do Docker
+- ls-l /var/lib/docker
+
 Exibir log de uma imagem ou  container 
 - Examinar logs de um container <br>
 [[docker logs nome_container]]
