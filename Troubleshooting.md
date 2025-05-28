@@ -18,4 +18,13 @@ Exibir estrutura e informações de um container
 - Abri detalhe em um arquivo .json <br>
 [[docker inspect nome_container]]
 
+Exibir estrutura e informações de uma imagem e filtrar por um termo
+[[docker image inspect nome_imagem -f "{ .RootFS}"
+
+Exibir estrutura e informações de uma imagem e com formatação em .Json <br>
+[[Obs:]] necessário instalar o utilitário  jq ( apt-get install jq -y) <br>
+[[docker image inspect nome_imagem -f "{{json .RootFS}}"]] 
+
+
+
 
