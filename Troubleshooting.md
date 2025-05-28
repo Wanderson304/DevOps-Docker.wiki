@@ -22,8 +22,8 @@ Exibir estrutura e informações de uma imagem e filtrar por um termo
 [[docker image inspect nome_imagem -f "{ .RootFS}"
 
 Exibir estrutura e informações de uma imagem e com formatação em .Json <br>
-[[Obs:]] necessário instalar o utilitário  jq ( apt-get install jq -y) <br>
-[[docker image inspect nome_imagem -f "{{json .RootFS}}"]] 
+- [[Obs:]] necessário instalar o utilitário  jq ( apt-get install jq -y) <br>
+[[docker image inspect nome_imagem -f "{{json .RootFS}}" | jq]] 
 
 
 
