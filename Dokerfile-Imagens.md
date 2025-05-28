@@ -29,6 +29,9 @@
 
 **Outros**
 
+- Local padrão das magens do Docker <br>
+  /var/lib/docker/image/overlay2/layerdb/sha256
+
 - Construir uma imagem a partir do Dockerfile: _docker build -t [seu_user_docherhub/[nome-da-imagem] ._ <br>
   [[(O ponto significa diretório atual mas pode apontar o caminho onde o arquivo Dockerfile estar)]] <br>
 
