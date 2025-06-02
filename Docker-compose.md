@@ -17,6 +17,10 @@
 [Docker e docker-compose na prática](https://www.youtube.com/watch?v=YlYTnRRDRyM) <br>
 [Dicas rápidas para o docker-compose, por Fabio L. Janiszevski](https://www.youtube.com/watch?v=F48KPT8mpUU) <br>
 
+**Instalação**
+
+[Como Instalar Docker no CentOS + Docker Compose](https://www.hostinger.com/br/tutoriais/como-instalar-docker-compose-centos) <br>
+
 **Outros**
 
 [Como usar um arquivo .env no Docker Compose](https://www.warp.dev/terminus/docker-compose-env-file) - [[TOP]] <br>
