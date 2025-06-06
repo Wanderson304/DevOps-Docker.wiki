@@ -5,6 +5,9 @@
 [Mastering Docker Commands](https://www.linkedin.com/posts/ahmedalibutt_docker-basic-command-activity-7313855357691346944-pau3?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]] <br>
 [Comandos explicados](https://www.linkedin.com/posts/ahmedalibutt_docker-notes-activity-7329751353696645121-NurL?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) - [[TOP]]
 
+![image](https://github.com/user-attachments/assets/4726db19-adf4-407f-81f3-e19f5f3271c5) <br>
+Fonte: [Igo Ferreira](https://www.linkedin.com/posts/iagoferreirati_siga-me-para-mais-dicas-sobre-cloud-devops-activity-7336455521429774337-s2x2?utm_source=share&utm_medium=member_desktop&rcm=ACoAABqKUYEBO8NPZt0ea8wSQhKXlrVQhQ5Qf-o) <br>
+
 - Exibir informações do cluster: _docker system info_ <br>
 - Pesquisar por uma imagem: _docker search [nome da sua imagem]_ <br>
 - Baixar uma imagem: docker _image pull [nome da imagem]_ <br>
