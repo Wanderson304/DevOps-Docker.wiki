@@ -23,6 +23,7 @@
 
 **Outros**
 
+[Como usar varios arquivos Docker compose](https://chatgpt.com/share/6847dc1e-ec74-8001-862c-e9224db15243) <br>
 [Como usar um arquivo .env no Docker Compose](https://www.warp.dev/terminus/docker-compose-env-file) - [[TOP]] <br>
 [Ambiente de Desenvolvimento com Docker e Docker Compose | Master Class](https://www.youtube.com/watch?v=3Z7riTP0M14) <br>
 [Docker + ReactJS tutorial: Development to Production workflow + multi-stage builds + docker compose](https://www.youtube.com/watch?v=3xDAU5cvi5E&t=20s) <br>
