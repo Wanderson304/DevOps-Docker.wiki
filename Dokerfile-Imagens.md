@@ -29,6 +29,8 @@
 
 **Outros**
 
+[Criar imagem e enviar para Docker Hub](https://web.dio.me/track/formacao-kubernetes/course/criando-imagens-personalizadas-com-o-docker/learning/466e982b-bf07-4831-ba8b-90bca9a6e35d?autoplay=1) - [[TOP]] <br>
+
 - Local padrão das magens do Docker <br>
   /var/lib/docker/image/overlay2/layerdb/sha256
 
