@@ -7,6 +7,9 @@
 
 **Outros**
 
+Exibir informações sobre configurações do Docker instalado
+- docker system info
+
 Local padrão de arquivos do Docker
 - ls-l /var/lib/docker
 
